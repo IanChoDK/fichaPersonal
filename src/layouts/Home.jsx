@@ -5,7 +5,10 @@ const Home = () => {
     const navigate = useNavigate()
 
     return(
-        <Button label="Ir al formulario" onClick={()=> navigate('/tarjeta')}/>
+    <div>
+        <Button label="Registrarse" onClick={()=> navigate('/tarjeta')}/>
+        <Button label="Ir a personas registradas" onClick={() => navigate("/personas")}/>
+    </div>
     )
 }
 
